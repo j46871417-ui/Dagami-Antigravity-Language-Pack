@@ -1,10 +1,9 @@
 {
-  "version": "1.4.10",
+  "version": "1.5.16",
   "platform": "win32-x64",
   "scope": "Reviewed help and service descriptions only; commands, model output and code are not translated.",
   "reviewed_sha256": [
-    "94e4d860933071b43638e5a0cade86843d772990ae3c904dd891f08a996c8ad6",
-    "fade3d94282b8c1b12a24e54ffa930183bd6f6ff7a73a90421fb0aab4d9402ba"
+    "ADD_NEW_SHA256_HASHES_HERE_FOR_1.5.16"
   ],
   "strings": {
     "Model for the current CLI session": "Модель сессии",

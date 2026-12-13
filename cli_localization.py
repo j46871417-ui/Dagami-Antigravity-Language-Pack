@@ -1,7 +1,7 @@
 """Conservative offline translation of reviewed Go CLI UI literals.
 
 No instruction, pointer, string length, flag or model output modifications.
-Only the reviewed Windows x64 1.4.10 build family is accepted. The caller
+Only the reviewed Windows x64 1.5.16 build family is accepted. The caller
 owns transactional backup/rollback; unsupported versions fail before writes.
 """
 from __future__ import annotations

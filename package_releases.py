@@ -36,6 +36,7 @@ COMMON_FILES = [
     "CHANGES_1.2.0.md",
     "CHANGES_1.3.0.md",
     "CHANGES_1.3.1.md",
+    "CHANGES_1.4.0.md",
     "README.md",
     "LICENSE", "ASSET_SOURCES.json",
 ]
@@ -88,7 +89,7 @@ def add_windows_runtime(zf, prefix):
 def package_windows():
     out_zip = DIST_DIR / f"{BASE_NAME}-Windows.zip"
     # The standalone EXE already holds its runtime, dictionaries and assets.
-    files = ["INSTRUCTIONS.md", "CHANGES_1.2.0.md", "README.md", "LICENSE", "ASSET_SOURCES.json",
+    files = ["INSTRUCTIONS.md", "CHANGES_1.2.0.md", "CHANGES_1.4.0.md", "README.md", "LICENSE", "ASSET_SOURCES.json",
     ]
     print(f"[*] Packaging Windows: {out_zip.name}...")
     with zipfile.ZipFile(out_zip, "w", zipfile.ZIP_DEFLATED) as zf:

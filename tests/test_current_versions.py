@@ -105,7 +105,7 @@ class CurrentIde(unittest.TestCase):
             raw = json.dumps({'name': 'google-antigravity', 'contributes': {'commands': [
                 {'command': 'antigravity.openSettings', 'title': 'Open Settings'}]}}).encode()
             package.write_bytes(raw)
-            (base/'product.json').write_text('{"ideVersion":"2.6.0","commit":"fixture"}')
+            (base/'product.json').write_text('{"ideVersion":"2.10.0","commit":"fixture"}')
             panel = base/'out'/'jetskiAgent'/'main.js'; panel.parent.mkdir(parents=True)
             source = b'const machine = {command: "antigravity.openSettings", status: "Reading"};\n'
             panel.write_bytes(source)
